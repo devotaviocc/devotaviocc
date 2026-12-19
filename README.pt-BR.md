@@ -75,6 +75,22 @@ Graduando em Engenharia de Software pela Estácio. Bug bounty hunter na [Intigri
 
 ---
 
+### `$ git log --author=devotaviocc --all`
+
+<!--STATS:START-->
+<div align="center">
+
+<img alt="commits em 2026: 1.196" src="https://img.shields.io/badge/commits_em_2026-1.196-bf91f3?style=for-the-badge&labelColor=0d1117">
+<img alt="desde 2018: 1.261" src="https://img.shields.io/badge/desde_2018-1.261-38bdae?style=for-the-badge&labelColor=0d1117">
+<img alt="repositórios: 5" src="https://img.shields.io/badge/repositórios-5-70a5fd?style=for-the-badge&labelColor=0d1117">
+
+<sub>Contados da API do GitHub em 2026-12-19, contribuições privadas incluídas.</sub>
+
+</div>
+<!--STATS:END-->
+
+---
+
 ### `$ iwlist wlan0 scan`
 
 Estatísticas de wardriving — redes sem fio mapeadas e enviadas ao [WiGLE](https://wigle.net).
