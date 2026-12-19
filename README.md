@@ -78,9 +78,14 @@ Software Engineering undergraduate at Estácio. Bug bounty hunter on [Intigriti]
 ### `$ git log --author=devotaviocc --all`
 
 <!--STATS:START-->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devotaviocc/devotaviocc/main/assets/stats.svg?v=2026-12-19" alt="1194 commits in 2026, private repositories included" width="495">
-</div>
+|  | Commits |
+|:---|---:|
+| **2026** | **1,195** |
+| &nbsp;&nbsp;↳ in private repositories | 1,195 |
+| Since 2018 | 1,260 |
+| Repositories | 5 · 4 private |
+
+<sub>From the GitHub API on 2026-12-19, private contributions included.</sub>
 <!--STATS:END-->
 
 ---

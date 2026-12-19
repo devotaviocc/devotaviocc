@@ -78,9 +78,14 @@ Graduando em Engenharia de Software pela Estácio. Bug bounty hunter na [Intigri
 ### `$ git log --author=devotaviocc --all`
 
 <!--STATS:START-->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devotaviocc/devotaviocc/main/assets/stats.svg?v=2026-12-19" alt="1194 commits em 2026, repositórios privados incluídos" width="495">
-</div>
+|  | Commits |
+|:---|---:|
+| **2026** | **1.195** |
+| &nbsp;&nbsp;↳ em repositórios privados | 1.195 |
+| Desde 2018 | 1.260 |
+| Repositórios | 5 · 4 privados |
+
+<sub>Da API do GitHub em 2026-12-19, contribuições privadas incluídas.</sub>
 <!--STATS:END-->
 
 ---
