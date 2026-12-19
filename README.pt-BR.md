@@ -75,21 +75,6 @@ Graduando em Engenharia de Software pela Estácio. Bug bounty hunter na [Intigri
 
 ---
 
-### `$ git log --author=devotaviocc --all`
-
-<!--STATS:START-->
-|  | Commits |
-|:---|---:|
-| **2026** | **1.195** |
-| &nbsp;&nbsp;↳ em repositórios privados | 1.195 |
-| Desde 2018 | 1.260 |
-| Repositórios | 5 · 4 privados |
-
-<sub>Da API do GitHub em 2026-12-19, contribuições privadas incluídas.</sub>
-<!--STATS:END-->
-
----
-
 ### `$ iwlist wlan0 scan`
 
 Estatísticas de wardriving — redes sem fio mapeadas e enviadas ao [WiGLE](https://wigle.net).
