@@ -80,11 +80,11 @@ Graduando em Engenharia de Software pela Estácio. Bug bounty hunter na [Intigri
 <!--STATS:START-->
 <div align="center">
 
-<img alt="commits em 2026: 1.308" src="https://img.shields.io/badge/commits_em_2026-1.308-bf91f3?style=for-the-badge&labelColor=0d1117">
-<img alt="desde 2018: 1.373" src="https://img.shields.io/badge/desde_2018-1.373-38bdae?style=for-the-badge&labelColor=0d1117">
+<img alt="commits em 2026: 1.335" src="https://img.shields.io/badge/commits_em_2026-1.335-bf91f3?style=for-the-badge&labelColor=0d1117">
+<img alt="desde 2018: 1.400" src="https://img.shields.io/badge/desde_2018-1.400-38bdae?style=for-the-badge&labelColor=0d1117">
 <img alt="repositórios: 5" src="https://img.shields.io/badge/repositórios-5-70a5fd?style=for-the-badge&labelColor=0d1117">
 
-<sub>Contados da API do GitHub em 2026-12-24, contribuições privadas incluídas.</sub>
+<sub>Contados da API do GitHub em 2026-12-25, contribuições privadas incluídas.</sub>
 
 </div>
 <!--STATS:END-->
