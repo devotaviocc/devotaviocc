@@ -80,11 +80,11 @@ Software Engineering undergraduate at Estácio. Bug bounty hunter on [Intigriti]
 <!--STATS:START-->
 <div align="center">
 
-<img alt="commits in 2026: 1,335" src="https://img.shields.io/badge/commits_in_2026-1%2C335-bf91f3?style=for-the-badge&labelColor=0d1117">
-<img alt="since 2018: 1,400" src="https://img.shields.io/badge/since_2018-1%2C400-38bdae?style=for-the-badge&labelColor=0d1117">
+<img alt="commits in 2026: 1,352" src="https://img.shields.io/badge/commits_in_2026-1%2C352-bf91f3?style=for-the-badge&labelColor=0d1117">
+<img alt="since 2018: 1,417" src="https://img.shields.io/badge/since_2018-1%2C417-38bdae?style=for-the-badge&labelColor=0d1117">
 <img alt="repositories: 5" src="https://img.shields.io/badge/repositories-5-70a5fd?style=for-the-badge&labelColor=0d1117">
 
-<sub>Counted from the GitHub API on 2026-12-25, private contributions included.</sub>
+<sub>Counted from the GitHub API on 2026-12-26, private contributions included.</sub>
 
 </div>
 <!--STATS:END-->
